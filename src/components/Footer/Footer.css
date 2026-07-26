@@ -1,0 +1,66 @@
+.footer{
+
+padding:80px 0 40px;
+
+text-align:center;
+
+border-top:1px solid rgba(99,102,241,.15);
+
+}
+
+.backTop{
+    margin-top:30px !important;
+    transition:.35s !important;
+    background:rgba(99,102,241,.08);
+    border:1px solid rgba(99,102,241,.2);
+
+}
+
+.backTop:hover{
+    background:#6366F1;
+    color:white;
+    transform:translateY(-6px) scale(1.08) ;
+
+}
+
+.footer .MuiIconButton-root{
+    transition: .3s;
+}
+.footer .MuiIconButton-root:hover{
+    color:#babbfe;
+    transform:translateY(-4px);
+}
+
+.socialIcons{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:32px;
+
+}
+
+.socialIcons .MuiIconButton-root{
+
+    width:48px;
+
+    height:48px;
+
+    border:1px solid rgba(99,102,241,.15);
+
+    transition:.3s;
+
+}
+
+.socialIcons .MuiIconButton-root:hover{
+
+    background:#6366F1;
+
+    color:#fff;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 24px rgba(99,102,241,.35);
+
+}

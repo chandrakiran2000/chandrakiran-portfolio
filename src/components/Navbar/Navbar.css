@@ -1,0 +1,99 @@
+.navbar{
+}
+
+.logo{
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.logo:hover{
+    color: #6366f1;
+    transform:scale(1.05);
+}
+
+
+.navItem{
+    cursor: pointer;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+.navItem:hover {
+  color: #6366f1;
+}
+.navItem::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #6366f1;
+  transition: 0.3s;
+}
+.navItem:hover::after {
+  width: 100%;
+}
+
+.resumeButton{
+    border-radius: 12px !important;
+    padding: 10px 24px !important;
+}
+
+
+.navItem{
+    cursor:pointer;
+    font-weight:500;
+    position:relative;
+    transition:.3s;
+}
+
+.navItem::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:#6366F1;
+    transition:.3s;
+}
+
+.navItem:hover{
+    color:#6366F1;
+}
+
+.navItem:hover::after{
+    width:100%;
+}
+
+.navItem.activeNav{
+    color:#6366F1;
+}
+
+.navItem.activeNav::after{
+    width:100%;
+}
+
+.drawerItem{
+    margin:6px 8px !important;
+    border-radius:12px !important;
+    transition:.3s !important;
+}
+
+.drawerItem:hover{
+    background:rgba(99,102,241,.08);
+}
+
+.activeDrawer .drawerItem{
+    background:rgba(99,102,241,.15);
+}
+
+.activeDrawer .drawerIcon{
+    color:#6366F1;
+}
+
+.activeDrawer .MuiListItemText-primary{
+    color:#6366F1;
+    font-weight:600;
+}

@@ -1,0 +1,52 @@
+.aboutSection{
+    padding: 60px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.aboutImageWrapper{
+    display: flex;
+    justify-content: center;
+}
+
+.aboutImage{
+    width: 100%;
+    max-width: 400px;
+    border-radius: 24px;
+    object-fit: "cover";
+    box-shadow: 0 20px 40px rgba(99,102,241,.12);
+    transition: .4s;
+    margin-bottom: 30px;
+}
+.aboutImage:hover{
+    transform: translateY(-8px) scale(1.02);
+    
+}
+
+.aboutCard{
+    padding: 28px;
+    border-radius: 20px;
+    background:rgba(255,255,255,.04);
+    backdrop-filter:blur(15px);
+    text-align:center;
+    transition:.35s;
+    height:100%;
+    border: 1px solid rgba(99,102,241,.12);
+}
+
+.aboutCard:hover{
+    transform:translateY(-8px);
+    border-color: rgba(99,102,241,.35);
+    box-shadow: 0 15px 35px rgba(99,102,241,.15);
+}
+
+@media (max-width: 900px){
+    .aboutSection{
+        padding: 80px 0;
+        text-align: center;
+    }
+
+    .aboutImage{
+        margin-bottom: 40px;
+    }
+}

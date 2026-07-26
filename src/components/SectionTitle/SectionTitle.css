@@ -1,0 +1,16 @@
+.sectionTitle{
+    margin-bottom: 60px;
+}
+
+.sectionHeading{
+    color:#6366F1;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px !important;
+}
+
+.sectionSubHeading{
+    font-weight: 700 !important;
+}

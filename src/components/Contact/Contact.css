@@ -1,0 +1,121 @@
+.contactSection{
+    padding: 60px 0 100px;
+}
+
+.contactForm{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+@media(max-width:900px){
+
+.contactSection{
+
+padding:80px 0;
+
+text-align:center;
+
+}
+
+}
+
+.contactInfoCard{
+
+    padding:32px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.04);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(99,102,241,.12);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.contactInfoCard{
+    transition:
+        transform .35s,
+        box-shadow .35s,
+        border-color .35s;
+}
+
+.contactInfoCard:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 40px rgba(99,102,241,.12);
+
+}
+
+.contactDivider{
+
+    margin:28px 0;
+
+    height:1px;
+
+    background:rgba(99,102,241,.15);
+
+}
+
+.contactItem{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:4px 0;
+
+}
+
+.contactItem svg{
+    transition: .3s;
+}
+.contactItem:hover svg{
+    transform: scale(1.15);
+}
+
+.socialIcons{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:32px;
+
+}
+
+.socialIcons .MuiIconButton-root{
+
+    width:48px;
+
+    height:48px;
+
+    border:1px solid rgba(99,102,241,.15);
+
+    transition:.3s;
+
+}
+
+.socialIcons .MuiIconButton-root:hover{
+
+    background:#6366F1;
+
+    color:#fff;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 24px rgba(99,102,241,.35);
+
+}
