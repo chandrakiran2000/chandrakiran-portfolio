@@ -115,7 +115,8 @@ const Navbar = () => {
                   {mode === "dark" ? ( <LightModeRoundedIcon /> ) : ( <DarkModeRoundedIcon /> )}
                 </IconButton>
 
-                <Button variant="contained" className="resumeButton" href="/resume/Chandrakiran_Resume.pdf" download startIcon={<DownloadRoundedIcon/>} 
+
+                <Button variant="contained" className="resumeButton" href={personalInfo.resume} download startIcon={<DownloadRoundedIcon/>} 
                 sx={{height:48, display: {xs: "none", md: "inline-flex",}, px:{md:2, lg:3},  fontSize:{md:".9rem", lg:"1rem"},
                 minWidth:{md:110, lg:170}, "&:hover":{transform:"translateY(-3px)", boxShadow:"0 12px 25px rgba(99,102,241,.35)"}, transition:".3s"}}
                 aria-label="Download Resume"> 
@@ -177,7 +178,7 @@ const Navbar = () => {
                 </Box>
 
                 <Box sx={{px:2}}>
-                  <Button fullWidth variant="contained" href="/resume/Chandrakiran_Resume.pdf" download endIcon={<DownloadRoundedIcon />} 
+                  <Button fullWidth variant="contained" href={personalInfo.resume} download endIcon={<DownloadRoundedIcon />} 
                   sx={{transition:".3s", "&:hover":{transform:"translateY(-3px)", boxShadow:"0 12px 25px rgba(99,102,241,.35)"}, }}
                   aria-label="Download Resume">
                     Download Resume

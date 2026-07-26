@@ -19,7 +19,7 @@ const personalInfo = {
 
   linkedin: "https://www.linkedin.com/in/chandrakiran-ayyappagari-83a74b24a/",
 
-  resume: "/resume/Chandrakiran_Resume.pdf",
+  resume: "/resume/Chandrakiran-Ayyappagari-Resume.pdf",
 };
 
 export default personalInfo;

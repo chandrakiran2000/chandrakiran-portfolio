@@ -37,9 +37,7 @@ const Hero = () => {
                         </Typography>
 
                         <TypeAnimation sequence={["Full Stack Developer", 2000, 
-                        "Frontend Developer", 2000, "Backend Developer", 2000, 
-                        "React.js Developer", 2000, "Node.js Developer", 2000, 
-                        "JavaScript Developer", 2000, "TypeScript Developer", 2000]}
+                        "Frontend Developer", 2000, "Backend Developer", 2000, ]}
                         wrapper="span" speed={40} repeat={Infinity}
                         className="typingText" />
 

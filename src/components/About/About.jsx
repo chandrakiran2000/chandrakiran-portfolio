@@ -70,13 +70,6 @@ const About = () => {
 
                     <Grid size={{ xs: 12, sm: 4 }} >
                         <Box className="aboutCard">
-                            <Typography variant="h4" fontWeight={700} color="primary.main">2</Typography>
-                            <Typography>Years Industry Experience</Typography>
-                        </Box>
-                    </Grid>
-
-                    <Grid size={{ xs: 12, sm: 4 }} >
-                        <Box className="aboutCard">
                             <Typography variant="h4" fontWeight={700} color="primary.main">1</Typography>
                             <Typography>Full Stack Application</Typography>
                         </Box>

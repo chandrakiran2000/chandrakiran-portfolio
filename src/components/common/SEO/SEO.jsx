@@ -17,7 +17,6 @@ const SEO = () =>  {
 
 
 
-            <meta property="og:type" content="website" />
             <meta
             property="og:title"
             content="Chandrakiran Ayyappagari | Full Stack Developer"
@@ -27,7 +26,7 @@ const SEO = () =>  {
             content="Full Stack Developer specializing in React.js, Node.js, Express.js and PostgreSQL."
             />
             <meta property="og:image" content="/og-image.webp" />
-            <meta property="og:url" content="https://your-domain.vercel.app" />
+            <meta property="og:url" content="https://chandrakiran-ayyappagari.vercel.app" />
 
 
 
@@ -48,7 +47,7 @@ const SEO = () =>  {
 
 
             <meta name="theme-color" content="#6366F1" />
-            <link rel="canonical" href="https://your-domain.vercel.app" />
+            <link rel="canonical" href="https://chandrakiran-ayyappagari.vercel.app" />
 
         </Helmet>
     )

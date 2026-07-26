@@ -4,7 +4,7 @@ A modern, responsive, and animated personal portfolio website built with **React
 
 ## 🌐 Live Demo
 
-> https://your-vercel-url.vercel.app
+> https://chandrakiran-ayyappagari.vercel.app
 
 ---
 

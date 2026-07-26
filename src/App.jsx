@@ -21,20 +21,9 @@ const ScrollProgress = lazy(() => import ("./components/common/ScrollProgress/Sc
 
 
 const App = () => {
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setLoading(false)
-    }, 800)
-
-    return () => clearTimeout(timer)
-  }, [])
 
   return (
-    <>
-      {loading ? (<Loader loading={loading} />) : (
-        <Suspense fallback={null}>
+        <Suspense fallback={<Loader loading={true} />}>
           <Box
             component="main"
             sx={{
@@ -65,17 +54,9 @@ const App = () => {
 
             <Footer />
 
-            {/* <video width="800" controls>
-              <source  type="video/mp4">
-                Your browser does not support the video tag.
-                </source>
-            </video> */}
-
           </Box>
-        </Suspense>)
-        }
-      {/* </motion.div> */}
-    </>
+        </Suspense>
+        
   );
 }
 
