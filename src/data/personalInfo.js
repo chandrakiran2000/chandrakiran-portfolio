@@ -15,7 +15,7 @@ const personalInfo = {
 
   phone: "+91 7675072422",
 
-  github: "https://github.com/chandrakiran2000?tab=repositories",
+  github: "https://github.com/chandrakiran2000",
 
   linkedin: "https://www.linkedin.com/in/chandrakiran-ayyappagari-83a74b24a/",
 
